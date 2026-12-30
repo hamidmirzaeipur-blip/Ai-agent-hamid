@@ -1,1 +1,4 @@
 # Ai-agent-hamid
+requirements.txt
+requests==2.31.0
+python-dotenv==1.0.0
